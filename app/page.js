@@ -46,7 +46,7 @@ export default function Home() {
             {SIGHTINGS.map((s, i) => (
               <article key={s.title} className={i % 2 ? 'odd' : ''}>
                 <p>{s.body}</p>
-                <div><h3>{s.title}</h3><small>{s.kind} · {s.where}</small></div>
+                <div><h3>{s.href ? <a href={s.href} target="_blank" rel="noopener">{s.title}</a> : s.title}</h3><small>{s.kind} · {s.where}</small></div>
                 <i aria-hidden="true" />
               </article>
             ))}
@@ -84,7 +84,7 @@ export default function Home() {
       <section className="b-cta" id="contact">
         <span className="k">Pull up a chair</span>
         <h2>Want a seat at the table?<br />Start a conversation now.</h2>
-        <a href={seat} className="b-btn">{CONTACT.discord ? 'Join the Discord' : 'Email us'}</a>
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}><a href={seat} className="b-btn" target="_blank" rel="noopener">{CONTACT.discord ? 'Join the Discord' : 'Email us'}</a>{CONTACT.instagram && <a href={CONTACT.instagram} className="b-btn line" target="_blank" rel="noopener">Instagram</a>}</div>
       </section>
     </main>
   );

@@ -417,3 +417,5 @@ main.brand{flex:1;display:flex;flex-direction:column;gap:10px;padding:0 10px 10p
 .b-intro .bar{position:absolute;bottom:28px;left:50%;width:min(200px,40vw);height:1.5px;background:#3a3832;transform:translateX(-50%);overflow:hidden}
 .b-intro .bar i{display:block;height:100%;background:#d6cfbd;animation:fill 1.4s linear forwards}
 @keyframes fill{from{width:0}to{width:100%}}
+.b-btn.line{background:transparent;color:#e9e2d0;box-shadow:inset 0 0 0 1.5px #e9e2d0}
+.b-cards h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
