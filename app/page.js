@@ -12,7 +12,7 @@ export default function Home() {
       <section className="b-hero">
         <img src="/img/table.jpg" alt="Six players in green berets and merit badge sashes around a game table" />
         <div className="b-tick">{TICKER.map(t => <span key={t}>{t}</span>)}</div>
-        <h1><b>Tabletop games</b><br />for <span className="chip" aria-hidden="true" /> real tables</h1>
+        <h1><b>Tabletop games</b><br />for real tables</h1>
       </section>
 
       <section className="pnl" id="games">
