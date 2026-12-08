@@ -6,7 +6,7 @@ import CartButton from '@/components/CartButton';
 import { ToastHost } from '@/components/Toast';
 import { getSession } from '@/lib/supabase/server';
 
-const display = localFont({ src: './fonts/lilita.woff2', variable: '--font-display', display: 'swap' });
+const display = localFont({ src: './fonts/bricolage.woff2', weight: '200 800', variable: '--font-display', display: 'swap' });
 const body = localFont({
   src: [
     { path: './fonts/atk-400-normal.woff2', weight: '400', style: 'normal' },
@@ -25,7 +25,7 @@ export const metadata = {
   icons: { icon: '/icon.png', apple: '/icon.png' },
   openGraph: { title: 'Elder Brain Games', description: 'Games your students will beg to play again.', images: ['/img/og.png'], siteName: 'Elder Brain Games' },
 };
-export const viewport = { themeColor: '#131410', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
+export const viewport = { themeColor: '#171814', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 export const dynamic = 'force-dynamic';
 
 export default async function RootLayout({ children }) {

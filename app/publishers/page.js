@@ -12,7 +12,7 @@ export default async function Publishers() {
   const slots = (cons || []).reduce((a, c) => a + (c.demo_slots || 0), 0);
   const next = (cons || [])[0];
   return (
-    <main className="content gutter ink" style={{ background: 'var(--bg)', color: 'var(--fg)', marginBottom: -72, paddingBottom: 72 }}><div className="wrap section">
+    <main className="content gutter ink"><div className="wrap section">
       <div className="handbill">
         <Tentacles />
         <div className="top"><div className="corner">Elder Brain Games · Publisher program</div><div className="tag"><span className="stamp">Now recruiting</span></div></div>
