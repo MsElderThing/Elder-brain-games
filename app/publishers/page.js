@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { createClient } from '@/lib/supabase/server';
-import Tentacles from '@/components/Tentacles';
 import PublisherApply from '@/components/PublisherApply';
 
 export const metadata = { title: 'For publishers' };
@@ -14,7 +13,7 @@ export default async function Publishers() {
   return (
     <main className="content gutter ink"><div className="wrap section">
       <div className="handbill">
-        <Tentacles />
+        <img className="bg" src="/img/table-detail.jpg" alt="" />
         <div className="top"><div className="corner">Elder Brain Games · Publisher program</div><div className="tag"><span className="stamp">Now recruiting</span></div></div>
         <h1>Bring us<br />your game.<span className="alt">we'll get it into</span>classrooms.</h1>
         <p>We put tabletop games on teachers' shelves, in libraries, and in homeschool co-ops. Demo for a panel of teachers and kids. Winners get distribution, a catalog listing, a demo video, and a seat at our next con table.</p>
