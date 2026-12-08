@@ -20,12 +20,12 @@ const body = localFont({
 export const metadata = {
   metadataBase: new URL('https://elderbraingames.com'),
   title: { default: 'Elder Brain Games', template: '%s · Elder Brain Games' },
-  description: 'Tabletop games for classrooms, libraries, and homeschool co-ops. Played by teachers, scored by kids, shipped with a lesson plan.',
+  description: 'Alex and Curtis run tabletop games at conventions and online, make That\'s a Crit, and sell classroom-tested games to schools.',
   manifest: '/manifest.json',
   icons: { icon: '/icon.png', apple: '/icon.png' },
-  openGraph: { title: 'Elder Brain Games', description: 'Games your students will beg to play again.', images: ['/img/og.png'], siteName: 'Elder Brain Games' },
+  openGraph: { title: 'Elder Brain Games', description: 'Tabletop games for real tables.', images: ['/img/og.png'], siteName: 'Elder Brain Games' },
 };
-export const viewport = { themeColor: '#171814', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
+export const viewport = { themeColor: '#d9d4c7', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 export const dynamic = 'force-dynamic';
 
 export default async function RootLayout({ children }) {
